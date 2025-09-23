@@ -1,5 +1,3 @@
-# Lab Exercise: Understanding Git Merge Conflict Resolution
-
 This hands-on lab will help you understand how merge conflicts occur and how to resolve them effectively.
 
 ## Prerequisites
