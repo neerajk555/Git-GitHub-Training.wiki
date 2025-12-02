@@ -47,23 +47,23 @@ git add readme.md
 git commit -m "Added lines 4 and 5 in feature branch"
 ```
 
-### Step 4: Switch Back to Main Branch and Make Different Changes
+### Step 4: Switch Back to master Branch and Make Different Changes
 ```bash
-# Switch to main branch
-git checkout main
+# Switch to master branch
+git checkout master
 
 # Make different changes to the same file
 echo "This is line 4 added in main branch" >> readme.md
 echo "This is line 5 added in main branch" >> readme.md
 
-# Commit changes in main branch
+# Commit changes in master branch
 git add readme.md
-git commit -m "Added lines 4 and 5 in main branch"
+git commit -m "Added lines 4 and 5 in master branch"
 ```
 
 ### Step 5: Create the Merge Conflict
 ```bash
-# Try to merge feature-branch into main
+# Try to merge feature-branch into master
 git merge feature-branch
 ```
 
@@ -78,8 +78,8 @@ This is line 1
 This is line 2
 This is line 3
 <<<<<<< HEAD
-This is line 4 added in main branch
-This is line 5 added in main branch
+This is line 4 added in master branch
+This is line 5 added in master branch
 =======
 This is line 4 added in feature branch
 This is line 5 added in feature branch
